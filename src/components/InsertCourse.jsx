@@ -1,5 +1,6 @@
 import React, { useState } from "react"
 import axios from "axios"
+import NavigationBar from "./NavigationBar"
 
 const API_URL = "https://host-demo-app.onrender.com/api/add-course"
 
@@ -52,6 +53,7 @@ const InsertCourse = () => {
 
   return (
     <div className="container mt-5">
+        <NavigationBar/>
       <div className="row justify-content-center">
         <div className="col-md-7">
 
@@ -64,7 +66,7 @@ const InsertCourse = () => {
             <div className="card-body">
 
               {message !== "" && (
-                <div className={alert alert-${messageType}}>
+                <div className={'alert alert-${messageType}'}>
                   {message}
                 </div>
               )}
